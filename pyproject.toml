@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hollow-hex"
+version = "0.1.0"
+description = "Hollow STL models for SLA 3D printing with a vertical honeycomb infill"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Rare Kolesar", email = "svetozar@rarekolesar.com" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "scikit-image>=0.20"]
+keywords = ["3d-printing", "additive-manufacturing", "sla", "stl", "mesh", "honeycomb"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+hollow-hex = "hollow_hex:main"
+
+[project.urls]
+Homepage = "https://rarekolesar.com/en/"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["hollow_hex"]
