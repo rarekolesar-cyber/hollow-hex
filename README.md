@@ -1,5 +1,7 @@
 # hollow-hex
 
+[![tests](https://github.com/rarekolesar-cyber/hollow-hex/actions/workflows/tests.yml/badge.svg)](https://github.com/rarekolesar-cyber/hollow-hex/actions/workflows/tests.yml)
+
 Hollow STL models for SLA 3D printing and leave a vertical honeycomb inside. One command, one STL in, one STL out.
 
 ![Demo part seen from below and cut in half](docs/preview.png)
